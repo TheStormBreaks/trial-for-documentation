@@ -1,0 +1,13 @@
+{
+  "name": "hi-somya",
+  "version": "1.0.0",
+  "description": "Simple Hi Somya website",
+  "scripts": {
+    "build": "cp index.html dist/",
+    "dev": "npx serve dist",
+    "deploy": "netlify deploy --prod --dir=dist"
+  },
+  "devDependencies": {
+    "serve": "^14.2.0"
+  }
+}
